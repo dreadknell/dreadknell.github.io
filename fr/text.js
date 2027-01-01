@@ -10,9 +10,9 @@ front:{
   fight:'Petit écran, grands combats',fightP:'Déplace-toi avec le pouce gauche et combats avec le droit. Un sol rouge annonce toujours un danger, dans chaque contrée et face à chaque ennemi.',
   shots:[['Fais tomber le Pilier céleste','Le Chevalier des Tombes contre des golems et des cultistes dans les Champs de Scories.'],['Taille ton chemin dans la horde','La Tempête de lames dans les Champs des Tombes. Continue de frapper, et ta Frénésie de l\'Abîme grimpe sans cesse.'],['Déchaîne le ciel','Un porte-bouclier qui t\'attire à lui rencontre un météore dans la Forêt morte.']],
   world:'Dix contrées au-delà du dernier camp',worldP:'Suis l\'histoire de la cloche ou quitte la route. Touche une contrée pour en savoir plus.',
-  items:'{n} objets légendaires à traquer',itemsP:'Chaque objet légendaire a un pouvoir qui change ta façon de combattre. Cherche par nom, héros ou pouvoir.',itemsB:'Chercher un objet',
+  items:'Plus de 100 objets légendaires à traquer',itemsP:'Chaque objet légendaire a un pouvoir qui change ta façon de combattre. Cherche par nom, héros ou pouvoir.',itemsB:'Chercher un objet',
   all:'Trouve ton chemin',
-  cards:{start:'Les dix premières minutes, les commandes et les trois portails',heroes:'Chaque compétence, chaque choix et les deux voies',world:'Les dix contrées, qui y vit et où mènent les routes',bosses:'Chaque attaque spéciale et comment l\'éviter',items:'Les {n} objets légendaires, avec recherche',crafting:'Le forgeron, les gemmes, les runes, les ensembles, le Cube noir et le camp',news:'Ce qui est nouveau dans les dernières versions',help:'Questions et réponses et héros sauvegardés'}},
+  cards:{start:'Les dix premières minutes, les commandes et les trois portails',heroes:'Chaque compétence, chaque choix et les deux voies',world:'Les dix contrées, qui y vit et où mènent les routes',bosses:'Chaque attaque spéciale et comment l\'éviter',items:'Plus de 100 objets légendaires, avec recherche',crafting:'Le forgeron, les gemmes, les runes, les ensembles, le Cube noir et le camp',news:'Ce qui est nouveau dans les dernières versions',help:'Questions et réponses et héros sauvegardés'}},
 
 start:{
   h:'Débuter',p:'Ce qu\'il faut savoir avant ton premier combat, et ce qui s\'ouvre en chemin.',
@@ -51,7 +51,7 @@ bosses:{
 items:{
   h:'Objets légendaires',p:'Les objets légendaires ne tombent que pour les héros qui peuvent s\'en servir. Les chiffres valent pour le plus bas niveau de l\'objet. L\'armure et les dégâts des armes augmentent avec son niveau.',
   search:'Chercher un objet',ph:'Nom, pouvoir ou compétence',hero:'Héros',slot:'Emplacement',all:'Tout',clear:'Effacer',byLevel:'Par niveau',byName:'Par nom',
-  allN:'Les {n} objets',someN:'{n} objets sur {m}',forHero:' pour {the}',meta:'{slot}, {who}, objet de niveau {lv}',sockets:'1 châsse',dropped:'Butin de : {n}',reveal:'Montrer qui le laisse (spoiler)',none:'Aucun résultat. Essaie un mot plus court ou efface les filtres.'},
+  allN:'Plus de 100 objets',someN:'Objets : {n}',forHero:' pour {the}',meta:'{slot}, {who}, objet de niveau {lv}',sockets:'1 châsse',dropped:'Butin de : {n}',reveal:'Montrer qui le laisse (spoiler)',none:'Aucun résultat. Essaie un mot plus court ou efface les filtres.'},
 
 crafting:{
   h:'Artisanat et camp',p:'Rien de ce que tu trouves n\'est inutile. Voici quoi en faire.',

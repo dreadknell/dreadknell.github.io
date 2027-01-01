@@ -10,9 +10,9 @@ front:{
   fight:'Lille skærm, store kampe',fightP:'Løb med venstre tommel, og kæmp med højre. Rød jord betyder altid fare, i alle lande og fra alle fjender.',
   shots:[['Kald Himmelsøjlen ned','Gravridderen mod golemer og kultister i Slaggemarken.'],['Skær dig gennem hele flokken','Klingestorm i Gravmarken. Bliv ved med at ramme, så stiger din Dybderus.'],['Lad himlen falde ned','En skjolddrager, der trækker dig ind, møder en meteor i Den døde skov.']],
   world:'Ti lande på den anden side af den sidste lejr',worldP:'Følg historien om klokken, eller gå væk fra vejen. Tryk på et land for at læse om det.',
-  items:'{n} legendariske ting at gå på jagt efter',itemsP:'Hver legendarisk ting har en kraft, der ændrer måden, du kæmper på. Søg på navn, helt eller kraft.',itemsB:'Søg i tingene',
+  items:'Mere end 100 legendariske ting at gå på jagt efter',itemsP:'Hver legendarisk ting har en kraft, der ændrer måden, du kæmper på. Søg på navn, helt eller kraft.',itemsB:'Søg i tingene',
   all:'Find rundt på siden',
-  cards:{start:'De første ti minutter, styringen og de tre portaler',heroes:'Alle evner, alle valg og begge veje',world:'De ti lande, hvem der bor der, og hvor vejene fører hen',bosses:'Alle særlige angreb, og hvordan du undgår dem',items:'Alle {n} legendariske ting, og du kan søge i dem',crafting:'Smeden, ædelsten, runer, sæt, Den sorte terning og lejren',news:'Det nye i de seneste udgaver',help:'Spørgsmål og svar og gemte helte'}},
+  cards:{start:'De første ti minutter, styringen og de tre portaler',heroes:'Alle evner, alle valg og begge veje',world:'De ti lande, hvem der bor der, og hvor vejene fører hen',bosses:'Alle særlige angreb, og hvordan du undgår dem',items:'Mere end 100 legendariske ting, og du kan søge i dem',crafting:'Smeden, ædelsten, runer, sæt, Den sorte terning og lejren',news:'Det nye i de seneste udgaver',help:'Spørgsmål og svar og gemte helte'}},
 
 start:{
   h:'Kom i gang',p:'Det, du skal vide før din første kamp, og det, der åbner sig undervejs.',
@@ -51,7 +51,7 @@ bosses:{
 items:{
   h:'Legendariske ting',p:'Legendariske ting falder kun til helte, der kan bruge dem. Tallene gælder det laveste niveau, tingen findes på. Rustning og våbenskade vokser med tingens niveau.',
   search:'Søg i tingene',ph:'Søg på navn, kraft eller evne',hero:'Helt',slot:'Plads',all:'Alle',clear:'Ryd',byLevel:'Efter niveau',byName:'Efter navn',
-  allN:'Alle {n} ting',someN:'{n} af {m} ting',forHero:' til {the}',meta:'{slot}, {who}, tingens niveau {lv}',sockets:'1 hul',dropped:'Falder fra {n}',reveal:'Vis, hvem der taber den (afslører noget)',none:'Der er ikke noget, der passer. Prøv et kortere ord, eller ryd filtrene.'},
+  allN:'Mere end 100 ting',someN:'Ting: {n}',forHero:' til {the}',meta:'{slot}, {who}, tingens niveau {lv}',sockets:'1 hul',dropped:'Falder fra {n}',reveal:'Vis, hvem der taber den (afslører noget)',none:'Der er ikke noget, der passer. Prøv et kortere ord, eller ryd filtrene.'},
 
 crafting:{
   h:'Håndværk og lejr',p:'Intet, du finder, er nytteløst. Her er, hvad du kan bruge det til.',

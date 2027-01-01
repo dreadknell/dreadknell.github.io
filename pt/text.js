@@ -10,9 +10,9 @@ front:{
   fight:'Tela pequena, grandes lutas',fightP:'Mova-se com o polegar esquerdo e lute com o direito. Chão vermelho sempre significa perigo, em todas as terras e com todos os inimigos.',
   shots:[['Faça cair o Pilar celestial','O Cavaleiro da Tumba contra golems e cultistas nos Campos de Escória.'],['Abra caminho pela horda inteira','A Tempestade de lâminas nos Campos das Tumbas. Continue acertando, e o seu Frenesi do Abismo não para de subir.'],['Faça o céu desabar','Um porta-escudo que puxa você encontra um meteoro na Floresta Morta.']],
   world:'Dez terras além do último acampamento',worldP:'Siga a história do sino ou saia da estrada. Toque em uma terra para saber mais.',
-  items:'{n} itens lendários para caçar',itemsP:'Cada item lendário tem um poder que muda o seu jeito de lutar. Busque por nome, herói ou poder.',itemsB:'Buscar itens',
+  items:'Mais de 100 itens lendários para caçar',itemsP:'Cada item lendário tem um poder que muda o seu jeito de lutar. Busque por nome, herói ou poder.',itemsB:'Buscar itens',
   all:'Encontre o que procura',
-  cards:{start:'Os dez primeiros minutos, os controles e os três portais',heroes:'Todas as habilidades, todas as escolhas e os dois caminhos',world:'As dez terras, quem vive nelas e para onde levam as estradas',bosses:'Todos os ataques especiais e como escapar deles',items:'Todos os {n} itens lendários, com busca',crafting:'O ferreiro, as gemas, as runas, os conjuntos, o Cubo Negro e o acampamento',news:'O que há de novo nas últimas versões',help:'Perguntas e respostas e heróis salvos'}},
+  cards:{start:'Os dez primeiros minutos, os controles e os três portais',heroes:'Todas as habilidades, todas as escolhas e os dois caminhos',world:'As dez terras, quem vive nelas e para onde levam as estradas',bosses:'Todos os ataques especiais e como escapar deles',items:'Mais de 100 itens lendários, com busca',crafting:'O ferreiro, as gemas, as runas, os conjuntos, o Cubo Negro e o acampamento',news:'O que há de novo nas últimas versões',help:'Perguntas e respostas e heróis salvos'}},
 
 start:{
   h:'Comece aqui',p:'O que saber antes da sua primeira luta e o que se abre pelo caminho.',
@@ -51,7 +51,7 @@ bosses:{
 items:{
   h:'Itens lendários',p:'Itens lendários só caem para heróis que podem usá-los. Os números valem para o nível mais baixo do item. A armadura e o dano das armas crescem com o nível dele.',
   search:'Buscar itens',ph:'Nome, poder ou habilidade',hero:'Herói',slot:'Espaço',all:'Todos',clear:'Limpar',byLevel:'Por nível',byName:'Por nome',
-  allN:'Todos os {n} itens',someN:'{n} de {m} itens',forHero:' para {the}',meta:'{slot}, {who}, item de nível {lv}',sockets:'1 engaste',dropped:'Saque de: {n}',reveal:'Mostrar quem deixa cair (spoiler)',none:'Nada encontrado. Tente uma palavra mais curta ou limpe os filtros.'},
+  allN:'Mais de 100 itens',someN:'Itens: {n}',forHero:' para {the}',meta:'{slot}, {who}, item de nível {lv}',sockets:'1 engaste',dropped:'Saque de: {n}',reveal:'Mostrar quem deixa cair (spoiler)',none:'Nada encontrado. Tente uma palavra mais curta ou limpe os filtros.'},
 
 crafting:{
   h:'Criação e acampamento',p:'Nada do que você encontra é inútil. Veja aqui o que fazer com tudo.',

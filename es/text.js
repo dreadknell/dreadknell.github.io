@@ -10,9 +10,9 @@ front:{
   fight:'Pantalla pequeña, grandes batallas',fightP:'Muévete con el pulgar izquierdo y pelea con el derecho. El suelo rojo siempre significa peligro, en todas las tierras y con todos los enemigos.',
   shots:[['Haz caer el Pilar celestial','El Caballero de la Tumba contra gólems y cultistas en los Campos de Escoria.'],['Ábrete paso entre toda la horda','La Tormenta de hojas en los Campos de Tumbas. Sigue golpeando y tu Frenesí del Abismo no dejará de subir.'],['Desata el cielo','Un portaescudo que te atrae se topa con un meteorito en el Bosque Muerto.']],
   world:'Diez tierras más allá del último campamento',worldP:'Sigue la historia de la campana o sal del camino. Toca una tierra para saber más.',
-  items:'{n} objetos legendarios por encontrar',itemsP:'Cada objeto legendario tiene un poder que cambia tu forma de pelear. Busca por nombre, héroe o poder.',itemsB:'Buscar objetos',
+  items:'Más de 100 objetos legendarios por encontrar',itemsP:'Cada objeto legendario tiene un poder que cambia tu forma de pelear. Busca por nombre, héroe o poder.',itemsB:'Buscar objetos',
   all:'Encuentra lo que buscas',
-  cards:{start:'Los primeros diez minutos, los controles y los tres portales',heroes:'Todas las habilidades, todas las opciones y ambos caminos',world:'Las diez tierras, quién vive en ellas y adónde llevan los caminos',bosses:'Todos los ataques especiales y cómo evitarlos',items:'Los {n} objetos legendarios, con buscador',crafting:'El herrero, las gemas, las runas, los conjuntos, el Cubo Negro y el campamento',news:'Lo nuevo de las últimas versiones',help:'Preguntas y respuestas y héroes guardados'}},
+  cards:{start:'Los primeros diez minutos, los controles y los tres portales',heroes:'Todas las habilidades, todas las opciones y ambos caminos',world:'Las diez tierras, quién vive en ellas y adónde llevan los caminos',bosses:'Todos los ataques especiales y cómo evitarlos',items:'Más de 100 objetos legendarios, con buscador',crafting:'El herrero, las gemas, las runas, los conjuntos, el Cubo Negro y el campamento',news:'Lo nuevo de las últimas versiones',help:'Preguntas y respuestas y héroes guardados'}},
 
 start:{
   h:'Primeros pasos',p:'Lo que conviene saber antes de tu primera batalla y lo que se abre por el camino.',
@@ -51,7 +51,7 @@ bosses:{
 items:{
   h:'Objetos legendarios',p:'Los objetos legendarios solo caen para héroes que pueden usarlos. Los números corresponden al nivel más bajo del objeto. La armadura y el daño de las armas crecen con su nivel.',
   search:'Buscar objetos',ph:'Nombre, poder o habilidad',hero:'Héroe',slot:'Espacio',all:'Todos',clear:'Borrar',byLevel:'Por nivel',byName:'Por nombre',
-  allN:'Los {n} objetos',someN:'{n} de {m} objetos',forHero:' para {the}',meta:'{slot}, {who}, objeto de nivel {lv}',sockets:'1 hueco',dropped:'Botín de: {n}',reveal:'Mostrar quién lo suelta (spoiler)',none:'No hay resultados. Prueba con una palabra más corta o borra los filtros.'},
+  allN:'Más de 100 objetos',someN:'Objetos: {n}',forHero:' para {the}',meta:'{slot}, {who}, objeto de nivel {lv}',sockets:'1 hueco',dropped:'Botín de: {n}',reveal:'Mostrar quién lo suelta (spoiler)',none:'No hay resultados. Prueba con una palabra más corta o borra los filtros.'},
 
 crafting:{
   h:'Artesanía y campamento',p:'Nada de lo que encuentras es inútil. Aquí verás qué hacer con ello.',

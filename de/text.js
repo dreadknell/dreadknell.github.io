@@ -10,9 +10,9 @@ front:{
   fight:'Kleiner Bildschirm, große Kämpfe',fightP:'Lauf mit dem linken Daumen und kämpf mit dem rechten. Roter Boden heißt immer Gefahr, in jedem Land und bei jedem Feind.',
   shots:[['Ruf die Himmelssäule herab','Der Grabritter gegen Golems und Kultisten in den Schlackefeldern.'],['Schneide dich durch die ganze Horde','Klingensturm in den Grabfeldern. Triff immer weiter, dann steigt dein Tiefenrausch.'],['Lass den Himmel einstürzen','Ein Schildträger, der dich heranzieht, trifft im Toten Wald auf einen Meteor.']],
   world:'Zehn Länder hinter dem letzten Lager',worldP:'Folge der Geschichte der Glocke oder verlass den Weg. Tippe auf ein Land, um mehr darüber zu lesen.',
-  items:'{n} legendäre Gegenstände warten auf dich',itemsP:'Jeder legendäre Gegenstand hat eine Kraft, die deinen Kampfstil verändert. Such nach Name, Held oder Kraft.',itemsB:'Gegenstände durchsuchen',
+  items:'Mehr als 100 legendäre Gegenstände warten auf dich',itemsP:'Jeder legendäre Gegenstand hat eine Kraft, die deinen Kampfstil verändert. Such nach Name, Held oder Kraft.',itemsB:'Gegenstände durchsuchen',
   all:'Finde dich zurecht',
-  cards:{start:'Die ersten zehn Minuten, die Steuerung und die drei Portale',heroes:'Jede Fertigkeit, jede Wahl und beide Wege',world:'Die zehn Länder, wer dort lebt und wohin die Wege führen',bosses:'Jeder Spezialangriff und wie du ihm entgehst',items:'Alle {n} legendären Gegenstände, mit Suche',crafting:'Der Schmied, Edelsteine, Runen, Sets, der schwarze Würfel und das Lager',news:'Was in den neuesten Versionen dazugekommen ist',help:'Fragen und Antworten und gespeicherte Helden'}},
+  cards:{start:'Die ersten zehn Minuten, die Steuerung und die drei Portale',heroes:'Jede Fertigkeit, jede Wahl und beide Wege',world:'Die zehn Länder, wer dort lebt und wohin die Wege führen',bosses:'Jeder Spezialangriff und wie du ihm entgehst',items:'Mehr als 100 legendäre Gegenstände, mit Suche',crafting:'Der Schmied, Edelsteine, Runen, Sets, der schwarze Würfel und das Lager',news:'Was in den neuesten Versionen dazugekommen ist',help:'Fragen und Antworten und gespeicherte Helden'}},
 
 start:{
   h:'Einstieg',p:'Was du vor deinem ersten Kampf wissen solltest und was sich unterwegs öffnet.',
@@ -51,7 +51,7 @@ bosses:{
 items:{
   h:'Legendäre Gegenstände',p:'Legendäres fällt nur für Helden, die es benutzen können. Die Zahlen gelten für die niedrigste Stufe, auf der es den Gegenstand gibt. Rüstung und Waffenschaden wachsen mit seiner Stufe.',
   search:'Gegenstände durchsuchen',ph:'Name, Kraft oder Fertigkeit',hero:'Held',slot:'Platz',all:'Alle',clear:'Zurücksetzen',byLevel:'Nach Stufe',byName:'Nach Name',
-  allN:'Alle {n} Gegenstände',someN:'{n} von {m} Gegenständen',forHero:' für {the}',meta:'{slot}, {who}, Gegenstandsstufe {lv}',sockets:'1 Sockel',dropped:'Beute von: {n}',reveal:'Zeigen, wer ihn fallen lässt (Spoiler)',none:'Nichts gefunden. Versuch ein kürzeres Wort oder setz die Filter zurück.'},
+  allN:'Mehr als 100 Gegenstände',someN:'Gegenstände: {n}',forHero:' für {the}',meta:'{slot}, {who}, Gegenstandsstufe {lv}',sockets:'1 Sockel',dropped:'Beute von: {n}',reveal:'Zeigen, wer ihn fallen lässt (Spoiler)',none:'Nichts gefunden. Versuch ein kürzeres Wort oder setz die Filter zurück.'},
 
 crafting:{
   h:'Handwerk und Lager',p:'Nichts, was du findest, ist nutzlos. Hier steht, was du damit machen kannst.',

@@ -10,9 +10,9 @@ front:{
   fight:'Small screen, big fights',fightP:'Move with your left thumb and fight with your right. Red ground always means danger, in every land and from every enemy.',
   shots:[['Call down the Pillar of Heaven','The Grave Knight against golems and cultists in the Slag Fields.'],['Cut through the whole pack','Blade Storm in the Grave Fields. Keep hitting, and Deep Frenzy keeps climbing.'],['Let the sky fall','A shieldbearer that pulls you in meets a meteor in the Dead Forest.']],
   world:'Ten lands beyond the last camp',worldP:'Follow the story of the bell or walk off the road. Tap a land to read about it.',
-  items:'{n} legendary items to hunt for',itemsP:'Every legendary carries a power that changes how you fight. Search them by name, hero or power.',itemsB:'Search the items',
+  items:'More than 100 legendary items to hunt for',itemsP:'Every legendary carries a power that changes how you fight. Search them by name, hero or power.',itemsB:'Search the items',
   all:'Find your way around',
-  cards:{start:'The first ten minutes, the controls and the three portals',heroes:'Every skill, every choice and both paths',world:'The ten lands, who lives there and where the roads lead',bosses:'Every special attack and how to get out of its way',items:'All {n} legendary items, with search',crafting:'The smith, gems, runes, sets, the Black Cube and the camp',news:'What is new in the latest versions',help:'Questions and answers and saved heroes'}},
+  cards:{start:'The first ten minutes, the controls and the three portals',heroes:'Every skill, every choice and both paths',world:'The ten lands, who lives there and where the roads lead',bosses:'Every special attack and how to get out of its way',items:'More than 100 legendary items, with search',crafting:'The smith, gems, runes, sets, the Black Cube and the camp',news:'What is new in the latest versions',help:'Questions and answers and saved heroes'}},
 
 start:{
   h:'Start here',p:'What to know before your first fight, and what opens up as you grow.',
@@ -52,7 +52,7 @@ bosses:{
 items:{
   h:'Legendary items',p:'Legendaries only drop for heroes who can use them. Numbers are for the lowest item level shown. Armour and weapon damage grow with the item\'s level.',
   search:'Search items',ph:'Search by name, power or skill',hero:'Hero',slot:'Slot',all:'All',clear:'Clear',byLevel:'By level',byName:'By name',
-  allN:'All {n} items',someN:'{n} of {m} items',forHero:' for {the}',meta:'{slot}, {who}, item level {lv}',sockets:'1 socket',dropped:'Dropped by {n}',reveal:'Show who drops it (spoiler)',none:'Nothing matches. Try a shorter word or clear the filters.'},
+  allN:'More than 100 items',someN:'Items: {n}',forHero:' for {the}',meta:'{slot}, {who}, item level {lv}',sockets:'1 socket',dropped:'Dropped by {n}',reveal:'Show who drops it (spoiler)',none:'Nothing matches. Try a shorter word or clear the filters.'},
 
 crafting:{
   h:'Crafting and camp',p:'Nothing you find is useless. This is what to do with it.',
