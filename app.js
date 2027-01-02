@@ -107,9 +107,9 @@ function setCard(s){const S=T.crafting,ic={w:'sword0',h:'helm1',a:'mail1',g:'glo
 const F={q:'',h:'',k:'',s:'lv'};try{Object.assign(F,JSON.parse(sessionStorage.dkF))}catch(e){}
 function list(){if(!$('q'))return;const S=T.items,q=F.q.trim().toLowerCase().split(/\s+/).filter(Boolean),{h,k,s}=F;
   for(const a of['h','k','s'])$('v').querySelectorAll(`button[data-${a}]`).forEach(b=>b.setAttribute('aria-pressed',b.dataset[a]===F[a]));
-  const hid=o=>/^(ysra|lytter)$/.test(o.b),nm=o=>bare(o.n),L=G.items.filter(o=>(!h||!o.c||o.c===h)&&(!k||o.k===k)&&q.every(w=>[o.n,o.p,o.sk,(H[o.c]||{}).n||'',T.slot[o.k],hid(o)?'':o.f].join(' ').toLowerCase().includes(w))).sort((a,b)=>s==='n'?nm(a).localeCompare(nm(b),wish):a.lv-b.lv||a.n.localeCompare(b.n,wish));
+  const hid=o=>/^(ysra|lytter)$/.test(o.b),nm=o=>bare(o.n),L=G.items.filter(o=>(!h||!o.c||o.c===h)&&(!k||o.k===k)&&q.every(w=>[o.n,o.p,o.sk,(H[o.c]||{}).n||'',T.slot[o.k],hid(o)?'':o.b==='saelger'?S.sold:o.f].join(' ').toLowerCase().includes(w))).sort((a,b)=>s==='n'?nm(a).localeCompare(nm(b),wish):a.lv-b.lv||a.n.localeCompare(b.n,wish));
   $('cnt').textContent=(L.length===G.items.length?S.allN:S.someN).replace('{n}',L.length).replace('{m}',G.items.length)+(h?S.forHero.replace('{the}',T.the[h]):'');$('clr').hidden=!(q.length||h||k);$('none').hidden=!!L.length;
-  $('list').innerHTML=L.map(o=>`<li class="box">${it(o)}<div><h3>${esc(o.n)}</h3><p class="m">${f(S.meta,{slot:T.slot[o.k],who:o.c?H[o.c].n:T.any,lv:o.lv})}</p><p class="p">${o.sk?`<b>${esc(o.sk+col)}</b> `:''}${esc(o.p)}</p><p class="s">${stats(o.s)}${o.so?', '+esc(S.sockets):''}</p>${hid(o)?hide(S.reveal,`<p class="d">${f(S.dropped,{n:o.f})}</p>`):o.f?`<p class="d">${f(S.dropped,{n:o.f})}</p>`:''}</div></li>`).join('');
+  $('list').innerHTML=L.map(o=>`<li class="box">${it(o)}<div><h3>${esc(o.n)}</h3><p class="m">${f(S.meta,{slot:T.slot[o.k],who:o.c?H[o.c].n:T.any,lv:o.lv})}</p><p class="p">${o.sk?`<b>${esc(o.sk+col)}</b> `:''}${esc(o.p)}</p><p class="s">${stats(o.s)}${o.so?', '+esc(S.sockets):''}</p>${hid(o)?hide(S.reveal,`<p class="d">${f(S.dropped,{n:o.f})}</p>`):o.f?`<p class="d">${f(S.dropped,{n:o.f})}</p>`:o.b==='saelger'?`<p class="d">${esc(S.sold)}</p>`:''}</div></li>`).join('');
   try{sessionStorage.dkF=JSON.stringify(F)}catch(e){}}
 
 $('v').addEventListener('input',e=>{if(e.target.id==='q'){F.q=e.target.value;list()}});
