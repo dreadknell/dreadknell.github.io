@@ -1,5 +1,5 @@
 const GAME={
-ver:368,
+ver:369,
 sheet:{"skills":[10,11],"things":[8,5],"faces":[10,7]},
 thing:{"ild":0,"is":1,"jern":2,"vind":3,"torden":4,"blod":5,"nat":6,"sol":7,"sjael":8,"rubin":9,"safir":10,"topas":11,"smaragd":12,"ametyst":13,"coins":14,"stoev":15,"kort":16,"potion":17,"helm1":18,"mail1":19,"glove1":20,"boot1":21,"amulet0":22,"ring0":23,"kn_hammer":24,"kn_kiste":25,"kn_hjul":26,"kn_krog":27,"kn_byg":28,"kn_moent":29,"kn_fmorvar":30,"kn_map":31,"kn_pot":32,"kn_node":33,"sword0":34,"bog":35},
 face:{"skel":0,"imp":1,"archer":2,"wraith":3,"cult":4,"brute":5,"golem":6,"druknet":7,"krabbe":8,"sirene":9,"rimulv":10,"praest":11,"isgolem":12,"mumie":13,"skarab":14,"solpraest":15,"sandgolem":16,"loevkryb":17,"rodskytte":18,"skovaand":19,"barktrold":20,"mosefolk":21,"lygtemand":22,"mosekrabbe":23,"muddergolem":24,"klippeulv":25,"krystalkryb":26,"toneprast":27,"krystalgolem":28,"byboer":29,"sodkryb":30,"byvagt":31,"byskygge":32,"klokkesvend":33,"boss":34,"demon":35,"stemme":36,"moder":37,"hald":38,"skygge":39,"skipper":40,"ysra":41,"urulv":42,"lytter":43,"solkonge":44,"rodkonge":45,"krofatter":46,"stenklang":47,"borgmester":48,"kolos":49,"rod":50,"slagge":51,"d_ulrik":52,"d_hammer":53,"d_haengt":54,"d_soester":55,"d_is":56,"d_sol":57,"d_fader":58,"d_kok":59,"d_tone":60,"d_vagt":61},
